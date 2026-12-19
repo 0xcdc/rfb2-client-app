@@ -119,7 +119,7 @@ export default function Translate() {
     let changedRow = translations.find(row => row.newValue != null && row.newValue != row.value);
     while (changedRow) {
       const { id, languageId, set, newValue: value } = changedRow;
-      changedRow.value = value;
+      changedRow.value = value.trim();
       changedRow.newValue = null;
       changedRow = translations.find(row => row.newValue != null && row.newValue != row.value);
 
