@@ -8,8 +8,8 @@
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <script type="module">
-      import renderApp from './src/main.jsx';
       import graphQL from "./src/graphQL.js";
+      import renderApp from './src/main.jsx';
 
       const { data } = await graphQL(`{credentials { googleMapsApiKey }}`);
       const { googleMapsApiKey: key } = data.credentials;
